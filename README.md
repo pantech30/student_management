@@ -157,7 +157,7 @@ Email: staff@gmail.com
 Password: staff
 
 _For Student_
-Email: student@gmail.com
+Email:student@gmail.com
 Password: student
 
 ## Copyrights
